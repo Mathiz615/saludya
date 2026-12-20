@@ -13,6 +13,13 @@ App web para buscar médicos, compararlos y reservar citas. Tiene tres versiones
 - Sección para manejar las citas de la familia
 - Opciones para adultos mayores: letra más grande, alto contraste y lectura en voz alta
 
+## Qué funciona y qué es de ejemplo
+
+Es un prototipo de interfaz: los médicos, horarios y precios son datos de ejemplo, y no hay servidor ni base de datos.
+
+- **Funciona de verdad:** cambio entre las 3 vistas, filtros de búsqueda, letra grande, alto contraste y lectura en voz alta con la Web Speech API del navegador.
+- **Es simulado:** la "sugerencia IA" no usa inteligencia artificial; muestra textos ya escritos según la opción que eliges. La tabla para comparar médicos tiene datos fijos y las reservas solo muestran una confirmación en pantalla.
+
 ## Hecho con
 
 HTML, CSS y JavaScript.
