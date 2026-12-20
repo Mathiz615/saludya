@@ -4,6 +4,8 @@ App web para buscar médicos, compararlos y reservar citas. Tiene tres versiones
 
 **Ver la página:** https://mathiz615.github.io/saludya/
 
+![Captura de la página](captura.png)
+
 ## Qué tiene
 
 - Búsqueda de médicos por fecha, cercanía y seguro
