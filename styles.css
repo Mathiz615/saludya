@@ -202,6 +202,7 @@ button:disabled {
 
 .ia-encabezado {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
   gap: 8px;
@@ -446,6 +447,11 @@ button:disabled {
   .escritorio-cuerpo {
     grid-template-columns: 1fr;
   }
+}
+
+/* Sin esto, la tabla ancha estira la columna y el contenido se corta en el celular */
+.escritorio-cuerpo > * {
+  min-width: 0;
 }
 
 .columna-principal-padres {

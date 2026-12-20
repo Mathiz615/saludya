@@ -1,6 +1,6 @@
 # SaludYa
 
-App web para buscar médicos, compararlos y reservar citas. Tiene tres versiones según quién la usa: jóvenes, padres y adultos mayores.
+Prototipo de app web para buscar médicos, compararlos y reservar citas. Tiene tres versiones según quién la usa: jóvenes, padres y adultos mayores.
 
 **Ver la página:** https://mathiz615.github.io/saludya/
 
